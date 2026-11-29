@@ -1,0 +1,100 @@
+{
+  "device": "mps",
+  "batch_size": 128,
+  "seed": 42,
+  "epochs": 150,
+  "total_params": 187706,
+  "total_macs": 4399040,
+  "classes": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "runs": [
+    {
+      "opt_key": "sgd_nomom",
+      "opt_label": "SGD (momentum=0.0)",
+      "lr": 0.001,
+      "lr_tag": "1e-3",
+      "epochs": 150,
+      "final_train_acc": 43.878,
+      "final_test_acc": 44.12,
+      "best_test_acc": 44.12,
+      "final_test_loss": 1.480443,
+      "training_time_sec": 7273.259999999997,
+      "csv_path": "/Users/apple/.gemini/antigravity/scratch/mobilenetv3_cifar10/outputs/results_sgd_nomom_lr1e-3.csv"
+    },
+    {
+      "opt_key": "sgd_nomom",
+      "opt_label": "SGD (momentum=0.0)",
+      "lr": 1e-05,
+      "lr_tag": "1e-5",
+      "epochs": 150,
+      "final_train_acc": 12.352,
+      "final_test_acc": 11.41,
+      "best_test_acc": 11.5,
+      "final_test_loss": 2.301721,
+      "training_time_sec": 72458.51088523865,
+      "csv_path": "/Users/apple/.gemini/antigravity/scratch/mobilenetv3_cifar10/outputs/results_sgd_nomom_lr1e-5.csv"
+    },
+    {
+      "opt_key": "sgd_mom",
+      "opt_label": "SGD (momentum=0.9)",
+      "lr": 0.001,
+      "lr_tag": "1e-3",
+      "epochs": 150,
+      "final_train_acc": 74.642,
+      "final_test_acc": 73.01,
+      "best_test_acc": 73.01,
+      "final_test_loss": 0.762184,
+      "training_time_sec": 14591.248307943344,
+      "csv_path": "/Users/apple/.gemini/antigravity/scratch/mobilenetv3_cifar10/outputs/results_sgd_mom_lr1e-3.csv"
+    },
+    {
+      "opt_key": "sgd_mom",
+      "opt_label": "SGD (momentum=0.9)",
+      "lr": 1e-05,
+      "lr_tag": "1e-5",
+      "epochs": 150,
+      "final_train_acc": 16.682,
+      "final_test_acc": 18.24,
+      "best_test_acc": 18.38,
+      "final_test_loss": 2.281309,
+      "training_time_sec": 7728.219219923019,
+      "csv_path": "/Users/apple/.gemini/antigravity/scratch/mobilenetv3_cifar10/outputs/results_sgd_mom_lr1e-5.csv"
+    },
+    {
+      "opt_key": "adam",
+      "opt_label": "Adam",
+      "lr": 0.001,
+      "lr_tag": "1e-3",
+      "epochs": 150,
+      "final_train_acc": 93.268,
+      "final_test_acc": 81.27,
+      "best_test_acc": 81.27,
+      "final_test_loss": 0.764434,
+      "training_time_sec": 35920.16316008568,
+      "csv_path": "/Users/apple/.gemini/antigravity/scratch/mobilenetv3_cifar10/outputs/results_adam_lr1e-3.csv"
+    },
+    {
+      "opt_key": "adam",
+      "opt_label": "Adam",
+      "lr": 1e-05,
+      "lr_tag": "1e-5",
+      "epochs": 150,
+      "final_train_acc": 55.546,
+      "final_test_acc": 56.66,
+      "best_test_acc": 56.66,
+      "final_test_loss": 1.206695,
+      "training_time_sec": 7847.435091018677,
+      "csv_path": "/Users/apple/.gemini/antigravity/scratch/mobilenetv3_cifar10/outputs/results_adam_lr1e-5.csv"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+epoch,train_loss,train_acc,test_loss,test_acc,epoch_time_sec
+1,2.302673,9.6280,2.302685,7.8500,40.50
+2,2.302628,9.4280,2.302616,7.9300,40.83
